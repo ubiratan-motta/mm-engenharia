@@ -93,7 +93,7 @@
     if (data.msg) {
       lines.push('', 'Mensagem:', data.msg);
     }
-    var url = 'https://wa.me/5541998909345?text=' + encodeURIComponent(lines.join('\n'));
+    var url = 'https://wa.me/5541997569604?text=' + encodeURIComponent(lines.join('\n'));
     window.open(url, '_blank', 'noopener,noreferrer');
   }
 })();
