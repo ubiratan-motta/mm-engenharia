@@ -1,6 +1,6 @@
 # MM Engenharia — Site Institucional
 
-Site institucional oficial da **MM Engenharia** — empresa que desenvolve sistemas inteligentes de gestão com Analytics e Visualização de Dados (ClinicPro, BeautyPro e SellerPro).
+Site institucional oficial da **MM Engenharia** — empresa que desenvolve sistemas inteligentes de gestão com Analytics e Visualização de Dados (PayPro, OrçaPro, BeautyPro e CoachPro).
 
 > Projeto estático (HTML + CSS + JS) versionado no GitHub e conectado ao **Wix** como página oficial da empresa.
 
@@ -114,9 +114,9 @@ O fluxo de publicação é:
 
 ## Contato
 
-- **Site:** mmengenharia.com.br
-- **WhatsApp:** [(41) 99890-9345](https://wa.me/5541998909345)
-- **E-mail:** contato@mmengenharia.com.br
+- **Site:** www.mmenge.com
+- **WhatsApp:** [(41) 99756-9604](https://wa.me/5541997569604)
+- **E-mail:** contato.mm@mmenge.com
 - **Local:** Curitiba, PR — Brasil
 
 ---
