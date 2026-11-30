@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MM Engenharia">
+<circle cx="32" cy="32" r="28" fill="none" stroke="#0F2A44" stroke-width="2"/>
+<text x="32" y="40" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="22" letter-spacing="-2"><tspan fill="#0F2A44">M</tspan><tspan fill="#5FD0AE">M</tspan></text>
+<circle cx="55" cy="18" r="3.4" fill="#E07A3F"/>
+</svg>
