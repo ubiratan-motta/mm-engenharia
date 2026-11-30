@@ -44,3 +44,7 @@ build/
 .wix/
 wix-build/
 .wixsite/
+
+# Documentos internos (nao publicar)
+contratos/
+orçamentos/
