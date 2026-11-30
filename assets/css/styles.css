@@ -45,7 +45,7 @@ p{margin:0}
 #hdr{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .25s,box-shadow .25s}
 #hdr.up{background:rgba(15,42,68,.94);backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(244,246,245,.1)}
 .hdr-in{display:flex;align-items:center;justify-content:space-between;height:72px}
-.logo img{height:42px;display:block}
+.logo img{height:42px;width:auto;display:block}
 .nav{display:flex;align-items:center;gap:28px}
 .nav a{text-decoration:none;color:rgba(244,246,245,.85);font-size:.92rem;font-weight:500}
 .nav a:hover{color:var(--mint)}
@@ -136,7 +136,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--green);border-co
 .ft-grid h4{margin:0 0 16px;font-size:.75rem;text-transform:uppercase;letter-spacing:.16em;color:var(--orange-d)}
 .ft-grid a{display:block;text-decoration:none;padding:5px 0;font-size:.92rem}
 .ft-grid a:hover{color:var(--mint)}
-.ft-brand img{height:44px;margin-bottom:18px}
+.ft-brand img{height:44px;width:auto;margin-bottom:18px}
 .ft-brand p{font-size:.92rem;max-width:36ch}
 .ft-bottom{margin-top:52px;padding-top:24px;border-top:1px solid rgba(244,246,245,.14);font-size:.84rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
