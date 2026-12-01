@@ -1,12 +1,12 @@
 # Copilot Instructions — MM Engenharia (Site Institucional)
 
-Você está atuando no repositório do **site institucional da MM Engenharia**, um projeto estático (HTML + CSS + JS) hospedado via GitHub Pages e conectado ao Wix.
+Você está atuando no repositório do **site institucional da MM Engenharia**, um projeto estático (HTML + CSS + JS) hospedado via GitHub Pages em www.mmenge.com.
 
 ## Princípios
 
-1. **Sem frameworks** — HTML5, CSS3 e JavaScript vanilla (ES5-safe para máxima compatibilidade com embed Wix).
+1. **Sem frameworks** — HTML5, CSS3 e JavaScript vanilla.
 2. **Mobile-first** — sempre respeite os breakpoints existentes (`1100`, `900`, `768`, `420`).
-3. **Design System VOLT** — use exclusivamente as variáveis CSS de `assets/css/styles.css` (`--volt`, `--slate`, `--g-brand`, `--r-card`, etc.). Nunca hardcode cores hex já tokenizadas.
+3. **Padrão visual MM** — use exclusivamente as variáveis CSS de `assets/css/styles.css` (`--navy`, `--mint`, `--green`, `--orange`, `--r-card`, etc.). Nunca hardcode cores hex já tokenizadas.
 4. **Acessibilidade first** — todo elemento interativo deve ter `aria-*` apropriado, foco visível e ser navegável por teclado. Respeite `prefers-reduced-motion`.
 5. **SVGs inline** — ícones devem ser SVGs inline (estilo Lucide), nunca dependa de fontes de ícones.
 6. **Sem dependências de build** — não introduza Webpack, Vite, npm, etc. sem aprovação explícita.
@@ -18,7 +18,7 @@ Você está atuando no repositório do **site institucional da MM Engenharia**, 
 - `assets/js/main.js` — interações em IIFE, ES5-safe.
 - `assets/images/` — somente arquivos estáticos.
 
-## Convenções de classes (VOLT)
+## Convenções de classes
 
 | Prefixo | Uso                                 |
 |---------|-------------------------------------|

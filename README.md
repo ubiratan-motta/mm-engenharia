@@ -1,124 +1,101 @@
-# MM Engenharia — Site Institucional
+# MM Engenharia e Tecnologia — Site Institucional
 
-Site institucional oficial da **MM Engenharia** — empresa que desenvolve sistemas inteligentes de gestão com Analytics e Visualização de Dados (PayPro, OrçaPro, BeautyPro e CoachPro).
+Site institucional da **MM Engenharia e Tecnologia**, de Curitiba (PR): sistemas, dados e inteligência. Apresenta PayPro, OrçaPro, BeautyPro e CoachPro e o desenvolvimento sob medida.
 
-> Projeto estático (HTML + CSS + JS) versionado no GitHub e conectado ao **Wix** como página oficial da empresa.
+> Projeto estático (HTML + CSS + JS) publicado no **GitHub Pages** em [www.mmenge.com](https://www.mmenge.com).
 
 ## Stack
 
 - **HTML5** semântico + acessibilidade (ARIA, skip-link, `prefers-reduced-motion`)
-- **CSS3** puro com Design System próprio (`VOLT`) e variáveis CSS
-- **JavaScript** vanilla (ES5-safe) — scroll reveal, mobile menu, formulário
-- **Fonts:** Inter (300–900) + JetBrains Mono — via Google Fonts
-- **Hospedagem:** GitHub Pages → embed/conexão Wix
+- **CSS3** puro, com os tokens do padrão visual MM em variáveis CSS
+- **JavaScript** vanilla: scroll reveal, menu mobile, formulário e eventos de medição
+- **Fonte:** Inter (400–800), hospedada em `assets/fonts` (sem Google Fonts)
+- **Hospedagem:** GitHub Pages, domínio `www.mmenge.com` (arquivo `CNAME`)
 
 ## Estrutura
 
 ```
 .
-├── index.html                # Página única (landing)
+├── index.html                # Página única
+├── privacidade.html          # Política de Privacidade (LGPD)
+├── robots.txt · sitemap.xml
+├── favicon.svg · favicon.ico · apple-touch-icon.png
 ├── assets/
-│   ├── css/styles.css        # Design System VOLT
-│   ├── js/main.js            # Interações (reveal, menu, form)
-│   └── images/               # Assets visuais (logos, OG, favicons)
-├── .github/
-│   ├── copilot-instructions.md
-│   ├── ISSUE_TEMPLATE/
-│   ├── PULL_REQUEST_TEMPLATE.md
-│   └── workflows/pages.yml   # Deploy GitHub Pages
-├── .editorconfig
-├── .gitignore
+│   ├── css/styles.css        # Padrão visual MM
+│   ├── js/main.js            # Interações, formulário, medição
+│   ├── fonts/                # Inter (woff2)
+│   ├── logos/                # Logos oficiais (SVG e PNG)
+│   ├── icons/                # Ícones PNG
+│   └── images/               # OG image e prints dos sistemas (sistemas/)
+├── .github/                  # Templates e workflow de deploy
 └── README.md
 ```
 
-## Design System — VOLT
+Não versionados (`.gitignore`): `contratos/`, `orçamentos/` e `assets/images/_originais/` (capturas sem tratamento, com dados pessoais).
 
-| Token        | Valor                           |
-|--------------|---------------------------------|
-| Volt Blue    | `#33A1E0`                       |
-| Deep Blue    | `#0066CC`                       |
-| Dark Slate   | `#0F172A`                       |
-| Ghost White  | `#F8FAFC`                       |
-| Emerald      | `#10B981`                       |
-| Amber        | `#F59E0B`                       |
-| Radius Cards | `24px`                          |
-| Radius Btns  | `16px`                          |
-| Radius Icons | `12px`                          |
+## Padrão visual MM
 
-Efeitos: **Panel Shadow**, **Brand Glow**, **Glassmorphism** no header.
+| Uso                           | Cor                   |
+|-------------------------------|-----------------------|
+| Marinho (fundo escuro/texto)  | `#0F2A44`             |
+| Verde-menta (destaque escuro) | `#5FD0AE`             |
+| Verde MM (marca, claro)       | `#176B5B`             |
+| Verde profundo (PayPro)       | `#0F3D34`             |
+| Laranja (acento, botões)      | `#E07A3F`             |
+| Laranja em texto claro/escuro | `#B8531F` / `#F2A272` |
+| Off-white                     | `#F4F6F5`             |
+
+Inter em tudo; títulos em peso 800 com `letter-spacing: -0.02em`. Cartões com raio de 24px, botões em pílula, laranja só como acento.
 
 ## Desenvolvimento
 
-Por ser estático, basta abrir o `index.html` no navegador. Para servir localmente com live-reload:
+Por ser estático, basta abrir o `index.html` no navegador. Para servir localmente:
 
 ```bash
-# Opção 1 — Node.js
-npx serve .
-
-# Opção 2 — Python
+npx serve .            # Node.js
 python -m http.server 8080
-
-# Opção 3 — VS Code
-# Use a extensão "Live Server" e clique em "Go Live"
 ```
 
-Acesse `http://localhost:8080` (ou a porta indicada).
+## Formulário e medição
 
-## Integração com o Wix
-
-O fluxo de publicação é:
-
-1. **GitHub** — fonte da verdade do código (este repositório).
-2. **GitHub Pages** — publicação automática a cada push em `main` via workflow `.github/workflows/pages.yml`.
-3. **Wix** — página oficial da MM Engenharia.
-
-### Opções de conexão Wix → GitHub Pages
-
-- **Embed (iframe):** adicionar elemento *HTML iframe* no Wix Studio/Editor apontando para a URL do GitHub Pages.
-- **Velo (Wix CLI):** usar o Wix CLI para sincronizar código de páginas/widgets entre o Wix e este repositório (recomendado para integrações server-side com formulários e CMS Wix).
-- **Domínio próprio:** configurar `mmengenharia.com.br` no GitHub Pages via DNS e apontar subpáginas do Wix conforme necessário.
-
-> O formulário de leads atualmente abre o WhatsApp pré-preenchido. Para integrar com **Wix Forms / Wix CRM** ou um endpoint serverless, edite `submitLead()` em `assets/js/main.js`.
+- **Formulário:** envia a solicitação por e-mail para `contato.mm@mmenge.com` via [FormSubmit](https://formsubmit.co). No primeiro envio, o FormSubmit manda um e-mail de ativação para esse endereço, que precisa ser confirmado uma vez. Se o envio falhar, o site abre o WhatsApp com a mensagem pronta. O endpoint está em `assets/js/main.js` (`ENDPOINT`).
+- **Medição:** [Plausible](https://plausible.io), sem cookies. Exige cadastrar o site `www.mmenge.com` na conta Plausible. Eventos: `Lead`, `WhatsApp`, `Email` e `Acessar sistema`.
 
 ## Convenções de código
 
-- Mobile-first; breakpoints `1100`, `900`, `768`, `420`.
-- HTML semântico com `aria-*` e `role` em listas decorativas.
-- Sem dependências de build — escreva CSS/JS prontos para o navegador.
-- IDs e classes seguem o padrão **VOLT** (`vbtn`, `vcard`, `pcard`, `dcard`, `hcard`, `vbadge`, etc.).
+- Mobile-first; breakpoints `980` e `768`.
+- HTML semântico com `aria-*` e `role` quando necessário.
+- Sem dependências de build: CSS e JS prontos para o navegador.
 - Commits no padrão **Conventional Commits** (`feat:`, `fix:`, `chore:`, `docs:`, `style:`, `refactor:`).
 - Branch principal: `main`. Toda mudança via Pull Request.
 
 ## Acessibilidade
 
 - Skip-link para o conteúdo principal.
-- Navegação operável por teclado (foco visível, `Esc` fecha menu mobile).
-- Contraste validado (Volt Blue sobre Dark Slate).
+- Navegação por teclado (foco visível, `Esc` fecha o menu mobile).
 - Respeita `prefers-reduced-motion`.
 
 ## Performance
 
-- Sem frameworks/JS pesado.
-- Fontes via `preconnect` + `display=swap`.
-- CSS e JS minificáveis (não obrigatório — peso atual já é leve).
-- Sem imagens externas críticas no above-the-fold (SVGs inline).
+- Sem frameworks e sem JavaScript pesado.
+- Fonte Inter própria (woff2) com `preload` e `display=swap`; prints em WebP.
+- Logos em SVG; prints com `width`/`height` e `loading="lazy"`.
 
 ## Roadmap
 
-- [ ] Integrar formulário com Wix Forms / Wix CRM
-- [ ] Adicionar OG image, favicons e manifest
+- [ ] Link de acesso do BeautyPro (hoje desativado em produção)
 - [ ] Página `/obrigado` para conversão pós-formulário
-- [ ] Política de Privacidade (LGPD) e Termos de Uso
-- [ ] Analytics (GA4 / Wix Analytics)
+- [ ] Termos de Uso
+- [ ] Logos SVG de Parceiros e Direção Comercial
 - [ ] Testes E2E básicos com Playwright
 
 ## Contato
 
-- **Site:** www.mmenge.com
+- **Site:** [www.mmenge.com](https://www.mmenge.com)
 - **WhatsApp:** [(41) 99756-9604](https://wa.me/5541997569604)
 - **E-mail:** contato.mm@mmenge.com
 - **Local:** Curitiba, PR — Brasil
 
 ---
 
-© 2026 MM Engenharia — Todos os direitos reservados.
+© 2026 MM Engenharia e Tecnologia. Todos os direitos reservados.

@@ -48,3 +48,6 @@ wix-build/
 # Documentos internos (nao publicar)
 contratos/
 orçamentos/
+
+# Capturas originais sem tratamento (contem dados pessoais)
+assets/images/_originais/

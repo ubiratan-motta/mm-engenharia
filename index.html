@@ -6,17 +6,43 @@
   <title>MM Engenharia e Tecnologia — Sistemas, dados e inteligência</title>
   <meta name="description" content="MM Engenharia e Tecnologia, de Curitiba (PR): PayPro, OrçaPro, BeautyPro e CoachPro, mais desenvolvimento sob medida." />
 
+  <link rel="canonical" href="https://www.mmenge.com/" />
+  <meta name="robots" content="index, follow" />
+
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://www.mmenge.com/" />
   <meta property="og:title" content="MM Engenharia e Tecnologia" />
   <meta property="og:description" content="Sistemas, dados e inteligência. Produtos próprios com demonstração e implantação dedicadas." />
   <meta property="og:site_name" content="MM Engenharia e Tecnologia" />
+  <meta property="og:image" content="https://www.mmenge.com/assets/images/og-mm.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="MM Engenharia e Tecnologia — sistemas que organizam a sua operação" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#0F2A44" />
-  <link rel="icon" href="./assets/logos/04-Icone-MM-claro.png" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="./favicon.ico" sizes="48x48" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+
+  <link rel="preload" href="./assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./assets/fonts/inter-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "MM Engenharia e Tecnologia",
+    "url": "https://www.mmenge.com/",
+    "logo": "https://www.mmenge.com/assets/logos/04-Icone-MM-claro.png",
+    "email": "contato.mm@mmenge.com",
+    "telephone": "+55-41-99756-9604",
+    "address": { "@type": "PostalAddress", "addressLocality": "Curitiba", "addressRegion": "PR", "addressCountry": "BR" },
+    "contactPoint": { "@type": "ContactPoint", "contactType": "sales", "telephone": "+55-41-99756-9604", "email": "contato.mm@mmenge.com", "availableLanguage": "pt-BR" }
+  }
+  </script>
+
   <link rel="stylesheet" href="./assets/css/styles.css" />
 </head>
 <body>
@@ -25,7 +51,7 @@
   <header id="hdr">
     <div class="w hdr-in">
       <a href="#" class="logo" aria-label="MM Engenharia e Tecnologia — início">
-        <img src="./assets/logos/01-MM-Engenharia-e-Tecnologia-fundo-escuro.png" alt="MM Engenharia e Tecnologia" width="180" height="42" />
+        <img src="./assets/logos/01-MM-Engenharia-e-Tecnologia-fundo-escuro.svg" alt="MM Engenharia e Tecnologia" width="180" height="42" />
       </a>
       <nav class="nav" id="nav" aria-label="Navegação principal">
         <a href="#sistemas">Sistemas</a>
@@ -79,6 +105,7 @@
             <div class="sys-top">
               <div><span class="sys-name">PayPro</span><span class="sys-tag">Cobrança recorrente</span></div>
             </div>
+            <figure class="shot"><img src="./assets/images/sistemas/paypro.webp" alt="Tela do PayPro: visão geral com valores previstos, recebidos, em aberto e vencidos" width="1400" height="688" loading="lazy" decoding="async" /></figure>
             <p>Automatiza a cobrança de quem vive de mensalidade. Pix e boleto saem sozinhos, os lembretes disparam no prazo e os pagamentos são conciliados sem planilha.</p>
             <ul>
               <li>Pix e boleto automáticos</li>
@@ -100,6 +127,7 @@
             <div class="sys-top">
               <div><span class="sys-name">OrçaPro</span><span class="sys-tag">Orçamentos e nota fiscal</span></div>
             </div>
+            <figure class="shot"><img src="./assets/images/sistemas/orcapro.webp" alt="Tela do OrçaPro: painel com orçamentos recentes, validade e status" width="1400" height="627" loading="lazy" decoding="async" /></figure>
             <p>Padroniza o orçamento e liga a proposta ao estoque e à nota fiscal. Do primeiro PDF à emissão, sem redigitar nada.</p>
             <ul>
               <li>Orçamento em PDF com a sua marca</li>
@@ -140,6 +168,7 @@
             <div class="sys-top">
               <div><span class="sys-name">CoachPro</span><span class="sys-tag">Gestão de alunos</span></div>
             </div>
+            <figure class="shot"><img src="./assets/images/sistemas/coachpro.webp" alt="Tela do CoachPro: biblioteca de exercícios com busca e filtros" width="1400" height="681" loading="lazy" decoding="async" /></figure>
             <p>Plataforma com a marca do professor: biblioteca de exercícios com vídeo, treinos montados em minutos e um portal do aluno que funciona no celular.</p>
             <ul>
               <li>Biblioteca com vídeo</li>
@@ -217,6 +246,7 @@
         <div class="card rv" style="transition-delay:.12s">
           <h3 style="margin-bottom:20px">Solicitar demonstração</h3>
           <form id="lead-form" novalidate>
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" />
             <div class="fgrow">
               <div><label for="f-nome">Nome</label><input id="f-nome" type="text" name="nome" autocomplete="name" required /></div>
               <div><label for="f-tel">WhatsApp</label><input id="f-tel" type="tel" name="tel" placeholder="(41) 99999-9999" autocomplete="tel" required /></div>
@@ -236,8 +266,10 @@
               </select>
             </div>
             <div><label for="f-msg">Mensagem (opcional)</label><textarea id="f-msg" name="msg"></textarea></div>
+            <label class="consent"><input type="checkbox" id="f-ok" required /> <span>Li e concordo com a <a href="./privacidade.html">Política de Privacidade</a>.</span></label>
             <button type="submit" class="btn btn-primary" style="justify-content:center">Solicitar demonstração</button>
-            <p class="form-note">Os dados são enviados por WhatsApp para a nossa equipe.</p>
+            <p class="form-note">Sua mensagem chega por e-mail à nossa equipe, que responde em até 1 dia útil.</p>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
           </form>
         </div>
       </div>
@@ -248,7 +280,7 @@
     <div class="w">
       <div class="ft-grid">
         <div class="ft-brand">
-          <img src="./assets/logos/01-MM-Engenharia-e-Tecnologia-fundo-escuro.png" alt="MM Engenharia e Tecnologia" width="180" height="42" />
+          <img src="./assets/logos/01-MM-Engenharia-e-Tecnologia-fundo-escuro.svg" alt="MM Engenharia e Tecnologia" width="180" height="42" />
           <p>Sistemas, dados e inteligência. Produtos próprios, equipe dedicada para demonstração e implantação, e evolução conforme a necessidade dos clientes.</p>
         </div>
         <div>
@@ -274,6 +306,7 @@
       </div>
       <div class="ft-bottom">
         <span>© 2026 MM Engenharia e Tecnologia. Todos os direitos reservados.</span>
+        <a href="./privacidade.html">Política de Privacidade</a>
       </div>
     </div>
   </footer>
@@ -282,6 +315,7 @@
     <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.987-1.407A9.945 9.945 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.95 7.95 0 0 1-4.046-1.1l-.29-.172-3.002.846.848-2.924-.19-.3A7.957 7.957 0 0 1 4 12c0-4.418 3.582-8 8-8s8 3.582 8 8-3.582 8-8 8z"/></svg>
   </a>
 
+  <script defer data-domain="www.mmenge.com" src="https://plausible.io/js/script.js"></script>
   <script src="./assets/js/main.js" defer></script>
 </body>
 </html>
